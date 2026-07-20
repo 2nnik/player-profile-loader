@@ -64,6 +64,7 @@ This system is suitable for games that require persistent player progression, in
 * Levels and experience
 * Save data
 * Unlockables and achievements
+* Gamepasses
 
 ## Technologies
 
